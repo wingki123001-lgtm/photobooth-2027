@@ -134,7 +134,7 @@ h1, h2, p { margin: 0; font-weight: 400; }
 .links { display: flex; gap: 2.6rem; } .link { min-height: 44px; font-size: max(1.8rem, 15px); text-decoration: underline; text-underline-offset: 4px; } .link:disabled { opacity: .5; }
 #status { min-height: 1.4em; font-size: max(1.7rem, 14px); }
 #clip { width: 24rem; aspect-ratio: 9/16; background: #0c0a09; border: .8rem solid #0c0a09; outline: 1.5px solid #8a6f43; object-fit: cover; }
-.fine { font-size: max(1.4rem, 12.5px); opacity: .8; } .fine a { color: inherit; }
+.fine { font-size: max(1.4rem, 12.5px); opacity: .8; }
 #video { position: fixed; left: 0; top: 0; width: 2px; height: 2px; opacity: .01; pointer-events: none; }
 @media (max-height: 460px) and (orientation: landscape) { body { overflow: auto; } #home, #stage { overflow-y: auto; } }
 @media (prefers-reduced-motion: reduce) { .strip { transition: none; } }
@@ -166,7 +166,7 @@ h1, h2, p { margin: 0; font-weight: 400; }
     <p id="status" aria-live="polite"></p>
     <video id="clip" playsinline muted loop controls></video>
     <button class="btn" id="again">Take new photos</button>
-    <p class="fine">Save what you want to keep. Everything is erased when you leave this page.<br>Camera code adapted from <a href="https://github.com/madisonho/christmas-photobooth" target="_blank" rel="noopener">Christmas Photobooth</a></p>
+    <p class="fine">Save what you want to keep. Everything is erased when you leave this page.</p>
   </div>
 </div></main>
 
